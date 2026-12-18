@@ -1,12 +1,5 @@
 {
   "sent_events": [
-    "Bitcoin|2026-10-01|12:00|30m|M|GOLDEN",
-    "Bitcoin|2026-10-01|09:15|15m|L|DEATH",
-    "Bitcoin|2026-10-01|11:45|15m|L|GOLDEN",
-    "Bitcoin|2026-10-01|07:30|30m|M|DEATH",
-    "Bitcoin|2026-10-01|08:00|1h|S|DEATH",
-    "Bitcoin|2026-10-01|11:00|1h|S|GOLDEN",
-    "Bitcoin|2026-10-01|11:00|1h|M|GOLDEN",
     "Bitcoin|2026-10-01|09:00|1h|M|DEATH",
     "XAUBTC|2026-10-01|09:15|15m|M|GOLDEN",
     "XAUBTC|2026-10-01|09:30|30m|S|GOLDEN",
@@ -1999,7 +1992,14 @@
     "Gold|2026-12-18|00:00|15m|S|GOLDEN",
     "Gold|2026-12-17|21:00|15m|L|DEATH",
     "Gold|2026-12-18|00:15|15m|L|GOLDEN",
-    "Gold|2026-12-18|01:00|1h|M|GOLDEN"
+    "Gold|2026-12-18|01:00|1h|M|GOLDEN",
+    "Gold|2026-12-18|07:00|15m|S|DEATH",
+    "Gold|2026-12-18|08:15|15m|S|GOLDEN",
+    "Bitcoin|2026-12-18|07:00|15m|S|DEATH",
+    "Bitcoin|2026-12-18|08:30|15m|M|DEATH",
+    "XAUBTC|2026-12-18|07:00|15m|S|GOLDEN",
+    "XAUBTC|2026-12-18|08:00|15m|M|GOLDEN",
+    "XAUBTC|2026-12-18|08:00|30m|S|GOLDEN"
   ],
-  "last_email": "2026-12-18T01:52:22.700958"
+  "last_email": "2026-12-18T08:48:28.581613"
 }
